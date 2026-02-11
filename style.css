@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Carte CV */
+body > * {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* En-tête */
+header {
+    text-align: center;
+}
+
+header h1 {
+    color: #ad1457;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #555;
+}
+
+header img {
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 4px solid #ad1457;
+}
+
+/* Sections */
+section {
+    margin-top: 35px;
+}
+
+h2 {
+    color: #ad1457;
+    border-bottom: 2px solid #ad1457;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* Textes */
+p {
+    line-height: 1.8;
+    margin: 6px 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Liens */
+a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Réseaux sociaux */
+.social-links {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    font-size: 35px;
+    transition: transform 0.3s;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+}
+
+/* Couleurs logos */
+.facebook {
+    color: #1877f2;
+}
+
+.instagram {
+    color: #e1306c;
+}
+
+/* Le Wagon */
+.lewagon-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    color: #ad1457;
+}
+
+.lewagon-link img {
+    width: 60px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body > * {
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
+1976d2
